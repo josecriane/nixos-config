@@ -28,6 +28,7 @@
 
   boot.initrd.luks.devices."root" = {
     device = "/dev/disk/by-label/manet-crypt";
+    allowDiscards = true;
     bypassWorkqueues = true;
   };
 
