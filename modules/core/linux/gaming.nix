@@ -43,8 +43,7 @@
 
   # Kernel modules for controllers
   boot.kernelModules = [ "uinput" ];
-  # FIXME: xpadneo does not build against kernel 6.18 (ida_simple_get deprecated)
-  # hardware.xpadneo.enable = true; # Xbox controller support
+  hardware.xpadneo.enable = true;
 
   # Chiaki-ng (PS5 Remote Play) ports
   networking.firewall = {
