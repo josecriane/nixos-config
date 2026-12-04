@@ -35,11 +35,11 @@
 }:
 let
   pname = "bcn3d-stratos";
-  version = "2.2.1";
+  version = "2.3.0";
 
   src = fetchurl {
     url = "https://github.com/BCN3D/Stratos/releases/download/v${version}/BCN3D_Stratos_${version}.AppImage";
-    sha256 = "a4712b1183860dadada4eafbb534541e2f6ebbbd83afcd8e42d9cdf909193525";
+    sha256 = "e96f3daff60f6becbb0ed76f3c03b5fcd5f77b088d74d9e2da291478836440a4";
   };
 
   glLibs = lib.makeLibraryPath [
