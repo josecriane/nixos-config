@@ -8,7 +8,7 @@
 {
   # Custom system command entries for the quickshell launcher
   xdg.desktopEntries = {
-    "zellij" = {
+    "dev.zellij.Zellij" = {
       name = "Zellij";
       comment = "Terminal multiplexer";
       icon = "${config.home.homeDirectory}/.config/icons/zellij.png";
