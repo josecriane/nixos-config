@@ -85,6 +85,11 @@ in
       ];
     };
 
+    gpuVendor = mkOption {
+      type = types.nullOr (types.enum [ "nvidia" ]);
+      default = null;
+    };
+
     desktop = mkOption { type = types.bool; };
     develop = mkOption { type = types.bool; };
     gaming = mkOption {

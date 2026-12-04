@@ -6,6 +6,7 @@
   username = "sito";
   hostname = "bast";
   cpuVendor = "intel";
+  gpuVendor = "nvidia";
   fprint = false;
   keyboards = [
     {

@@ -1,6 +1,17 @@
-{ pkgs, ... }:
 {
-  home.packages = [ pkgs.brave ];
+  config,
+  lib,
+  pkgs,
+  ...
+}:
+{
+  home.packages = [
+    (pkgs.brave.override {
+      commandLineArgs = lib.optionalString (
+        config.machine.gpuVendor == "nvidia"
+      ) "--disable-gpu-memory-buffer-video-frames";
+    })
+  ];
 
   programs.firefox = {
     enable = true;
