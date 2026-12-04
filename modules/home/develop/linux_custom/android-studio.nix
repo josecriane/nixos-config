@@ -18,7 +18,7 @@ let
       rm -f $out/bin/android-studio
       makeWrapper ${pkgs.android-studio}/bin/android-studio $out/bin/android-studio \
         --prefix LD_LIBRARY_PATH : "${gpuLibPath}" \
-        --set STUDIO_JDK "${pkgs.jetbrains.jdk-21}/lib/openjdk" \
+        --set STUDIO_JDK "${pkgs.jetbrains.jdk}/lib/openjdk" \
         --set QT_QPA_PLATFORM xcb \
         --run ${lib.escapeShellArg vkIcdSetup}
     '';
