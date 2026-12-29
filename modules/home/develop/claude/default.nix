@@ -97,6 +97,27 @@ in
           ".heex" = "phoenix-heex";
         };
       };
+      c = {
+        command = lib.getExe' pkgs.clang-tools "clangd";
+        extensionToLanguage = {
+          ".c" = "c";
+          ".h" = "c";
+        };
+      };
+      kotlin = {
+        command = lib.getExe pkgs.kotlin-language-server;
+        extensionToLanguage = {
+          ".kt" = "kotlin";
+          ".kts" = "kotlin";
+        };
+      };
+      ocaml = {
+        command = "ocamllsp";
+        extensionToLanguage = {
+          ".ml" = "ocaml";
+          ".mli" = "ocaml";
+        };
+      };
     };
   };
 
